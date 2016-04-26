@@ -1,4 +1,4 @@
-I install linux often and on my boxes and start a clean install. 
+I install linux often on my virtual boxes and start a clean install. 
 
 For my projects i use git and therefore i create a script for import my github repositories automatically, and saves me a lot of typing and time.
 
