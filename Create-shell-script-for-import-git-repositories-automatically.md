@@ -117,7 +117,7 @@ gitRepositoryNames=(
 ```
  Note: you can alter this script to your needs.
 
-Now we have to adapt the first script for read the variables from file:
+Now we have to create a new shell script with the name 'impgitrep-from-file.sh' for read the variables from file:
 
 ```shell
 #!/bin/zsh
@@ -155,3 +155,8 @@ done
 ```
 
  Note: both files are in the same directory. If not you have to write the full path from the settings script.
+
+To run now the script you can execute it in a shell like this:
+```shell
+➜  ~ chmod +x impgitrep-from-file.sh && ./impgitrep-from-file.sh
+```
