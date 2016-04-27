@@ -158,5 +158,13 @@ done
 
 To run now the script you can execute it in a shell like this:
 ```shell
-➜  ~ chmod +x impgitrep-from-file.sh && ./impgitrep-from-file.sh
+$ chmod +x impgitrep-from-file.sh && ./impgitrep-from-file.sh
+```
+
+When you have to give a password for every repository than it is a good idea to add a cache for the credentials.
+
+You do that in git under linux with this command:
+ ```shell
+$ git config --global credential.helper cache
+# Set git to use the credential memory cache
 ```
