@@ -1,0 +1,1 @@
+ARandR is the shortcut for Another XRandR GUI and is the favorite Screen Layout Editor.
