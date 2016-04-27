@@ -161,10 +161,60 @@ To run now the script you can execute it in a shell like this:
 $ chmod +x impgitrep-from-file.sh && ./impgitrep-from-file.sh
 ```
 
-When you have to give a password for every repository than it is a good idea to add a cache for the credentials.
+When you have to give a password for every repository and the password is the same than it is a good idea to add a cache for the credentials.
 
 You do that in git under linux with this command:
  ```shell
 $ git config --global credential.helper cache
 # Set git to use the credential memory cache
 ```
+
+If your repository names have dots than you have to adapt the script like the following:
+
+```shell
+#!/bin/zsh
+# import remote git repositories to local git dir
+
+# import variables from file.
+source impgitrep-settings-bitbucket.sh
+
+# Echoes all commands before executing.
+set -o verbose
+
+# change to git directory
+cd $localCodeDir
+pwd
+# iterate over the repository names
+for gitRepositoryName in $gitRepositoryNames
+
+do
+	# create a string from the local repository directory for checks
+	localRepoDir=$(echo ${localCodeDir}${gitRepositoryName})
+	# check if the local repository directory already exists
+	if [[ -d $localRepoDir ]]; then 
+		# if yes skip and continue the iteration
+		echo -e "Directory $localRepoDir already exits, skipping ...\n"
+	else 
+		# if not then clone it and check out the develop branch  
+		echo -e "Directory $localRepoDir does not exits, start clone repository ...\n"
+		echo -e "Running clone command: $cloneCmd \n"
+		# git clone 
+		git clone https://$remoteUser@$remoteHost/$remoteUser/$gitRepositoryName.git
+		cd $gitRepositoryName 
+		git checkout develop
+		cd $localCodeDir			
+	fi
+done
+```
+What is changed is this:
+
+from
+```shell
+	localRepoDir=$(echo ${localCodeDir}${gitRepositoryName}|cut -d'.' -f1)
+```
+
+to
+```shell
+	localRepoDir=$(echo ${localCodeDir}${gitRepositoryName})
+```
+
