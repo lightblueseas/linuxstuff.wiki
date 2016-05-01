@@ -131,3 +131,10 @@ mvn clean install deploy:deploy -P oss.sonatype.org-staged-release
 
 Note: you will be prompt for the passphrase. If you run it from eclipse no passphrase is prompt.
 
+Trouble shotting: if no gnupg-agent is running you 'll get an error:
+ gpg: Sorry, no terminal at all requested - can't get input
+
+or 
+
+gpg: GPG-Agent ist in dieser Sitzung nicht vorhanden
+
