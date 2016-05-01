@@ -120,5 +120,5 @@ Create a maven profile in your pom.xml
 Now you can run from your mvn-project the deploy command like this:
 
 ```
-mvn clean deploy:deploy -Poss.sonatype.org-staged-release
+mvn clean install deploy:deploy -P oss.sonatype.org-staged-release
 ```
