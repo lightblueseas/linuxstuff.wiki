@@ -139,3 +139,7 @@ or
 
 gpg: GPG-Agent ist in dieser Sitzung nicht vorhanden
 
+Solution: you have to install the gnupg-agent:
+```
+sudo apt-get install gnupg-agent pinentry-gtk2 
+```
