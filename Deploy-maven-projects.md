@@ -129,3 +129,5 @@ Now you can run from your mvn-project the deploy command like this:
 mvn clean install deploy:deploy -P oss.sonatype.org-staged-release
 ```
 
+Note: you will be prompt for the passphrase. If you run it from eclipse no passphrase is prompt.
+
