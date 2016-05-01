@@ -116,9 +116,15 @@ Create a maven profile in your pom.xml
 
 	</profiles>
 ```
+Before deployment it is recommended to run the javadoc goal on project like this:
+
+```
+mvn javadoc:javadoc
+```
 
 Now you can run from your mvn-project the deploy command like this:
 
 ```
 mvn clean install deploy:deploy -P oss.sonatype.org-staged-release
 ```
+
