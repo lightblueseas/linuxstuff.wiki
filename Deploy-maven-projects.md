@@ -55,6 +55,7 @@ For a detail description follow this link:[how-to-generate-pgp-signatures-with-m
 	<activeProfiles />
 </settings>
 ```
+You have to replace the placeholders of course with your credetials.
 
 Create a maven profile in your pom.xml
 ```
