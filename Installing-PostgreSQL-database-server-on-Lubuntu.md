@@ -1,6 +1,6 @@
 ### Adding the PostgreSQL Apt Repository
 
-Add the repository to your apt list with this command line:
+Add the repository for your ubuntu release to your apt list with this command line:
 ```
 sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list'
 ```
@@ -15,6 +15,7 @@ wget -q https://www.postgresql.org/media/keys/ACCC4CF8.asc -O - | sudo apt-key a
 sudo apt-get update
 sudo apt-get install postgresql postgresql-contrib
 ```
+
 ### Set pw
 
 First you have to connect to postgres server:
