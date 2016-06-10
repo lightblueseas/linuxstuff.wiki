@@ -1,0 +1,1 @@
+[Initial-install-of-ubuntu-os](https://github.com/lightblueseas/linuxstuff/wiki/Initial-install-of-ubuntu-os)
