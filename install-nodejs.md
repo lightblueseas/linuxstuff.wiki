@@ -6,7 +6,7 @@ To use version Node.js v5.x:
 # Using Ubuntu
 curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
 sudo apt-get install -y nodejs
-
+```
 # Fixing npm permissions
 
 For a detailed description follow this [link](https://docs.npmjs.com/getting-started/fixing-npm-permissions).
@@ -15,6 +15,6 @@ We will use the first option:
 
 ```sh
 sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
-
+```
 
 Note: If you get error that node_modules folder not exists you can create it.
