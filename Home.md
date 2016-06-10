@@ -1,8 +1,12 @@
 Welcome to the linuxstuff wiki!
 
+# Initial-install-of-ubuntu-os
+
 In the first area you can find the initial tools you want to install:
 
  - [Initial-install-of-ubuntu-os](https://github.com/lightblueseas/linuxstuff/wiki/Initial-install-of-ubuntu-os)
+
+# Create shell script for import git repositories
 
 How to create shell script for import git repositories automatically
 
