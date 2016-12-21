@@ -22,3 +22,9 @@ Note: If you get error that node_modules folder not exists you can create it.
 sudo mkdir -p $(npm config get prefix)/lib/node_modules
 sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
 ```
+# Changing the npm's default directory to another directory
+
+create a directory in your home directory:
+```sh
+mkdir ~/.npm-global
+```
