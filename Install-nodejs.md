@@ -28,3 +28,16 @@ create a directory in your home directory:
 ```sh
 mkdir ~/.npm-global
 ```
+Tell npm to use the new directory:
+```sh
+npm config set prefix '~/.npm-global'
+```
+Export the bin directory by inserting following line in your ~/.profile:
+
+```sh
+export PATH=~/.npm-global/bin:$PATH
+```
+Update with:
+```sh
+source ~/.profile
+```
