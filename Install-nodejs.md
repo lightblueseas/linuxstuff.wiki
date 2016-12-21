@@ -11,6 +11,8 @@ sudo apt-get install -y nodejs
 
 For a detailed description follow this [link](https://docs.npmjs.com/getting-started/fixing-npm-permissions).
 
+They are two options for do that here is the first option.
+
 We will change the permission to npm's default directory:
 
 ```sh
@@ -22,7 +24,11 @@ Note: If you get error that node_modules folder not exists you can create it.
 sudo mkdir -p $(npm config get prefix)/lib/node_modules
 sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
 ```
+Thats it. If this is not an option for you use the second option that is described in the following section.
+
 # Changing the npm's default directory to another directory
+
+The second option is the following.
 
 create a directory in your home directory:
 ```sh
