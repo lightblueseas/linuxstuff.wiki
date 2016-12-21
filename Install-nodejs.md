@@ -11,7 +11,7 @@ sudo apt-get install -y nodejs
 
 For a detailed description follow this [link](https://docs.npmjs.com/getting-started/fixing-npm-permissions).
 
-We will use the first option:
+We will change the permission to npm's default directory:
 
 ```sh
 sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
