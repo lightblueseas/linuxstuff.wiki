@@ -47,3 +47,9 @@ Update with:
 ```sh
 source ~/.profile
 ```
+
+If you see next time by start the shell following message:
+```sh
+zsh compinit: insecure directories, run compaudit for list.
+Ignore insecure directories and continue [y] or abort compinit [n]? 
+```
