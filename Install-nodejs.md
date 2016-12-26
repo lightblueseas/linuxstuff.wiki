@@ -53,3 +53,9 @@ If you see next time by start the shell following message:
 zsh compinit: insecure directories, run compaudit for list.
 Ignore insecure directories and continue [y] or abort compinit [n]? 
 ```
+
+Than run following commands for fix this:
+```sh
+cd /usr/local/share/zsh
+sudo chmod -R 755 ./site-functions
+```
