@@ -24,7 +24,9 @@ sudo -u postgres psql
 ```
 than you can set the password
 ```
-\password postgres 
+postgres=# \password postgres
+Enter new password: [enter the new password]
+Enter it again: [retype the new password]
 ```
 
 set the new pw and than you can quit with
