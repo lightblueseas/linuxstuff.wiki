@@ -22,14 +22,19 @@ First you have to connect to postgres server:
 ```
 sudo -u postgres psql
 ```
-than you can set the password
+then your connected with the postgres server shell. This looks something like this:
+```
+postgres=# 
+```
+
+than you can set the password with the following command(without the 'postgres=#'-prefix):
 ```
 postgres=# \password postgres
 Enter new password: [enter the new password]
 Enter it again: [retype the new password]
 ```
 
-set the new pw and than you can quit with
+set the new pw and than you can quit with the following command(without the 'postgres=#'-prefix):
 ```
-\q
+postgres=# \q
 ```
