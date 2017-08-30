@@ -1,6 +1,6 @@
 # Removing partial packages
 
-To remove packages that are not needed you can run following command:
+The autoremove command removes packages that are installed as dependencies with the original package. Type the  following command:
 
 ```shell
 sudo apt-get autoremove
