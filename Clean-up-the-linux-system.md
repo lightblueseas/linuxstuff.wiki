@@ -1,6 +1,6 @@
 # Removing partial packages
 
-The autoremove command removes packages that are installed as dependencies with the original package. Type the  following command:
+The autoremove command removes packages that are installed as dependencies with the original package. To remove this packages type the  following command:
 
 ```shell
 sudo apt-get autoremove
