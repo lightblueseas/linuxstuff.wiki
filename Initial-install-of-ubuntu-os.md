@@ -115,6 +115,7 @@ mkdir ~/wss && mkdir ~/dev  && mkdir ~/dev/servers && mkdir ~/tmp && mkdir ~/app
 ```
 ### Install Ubuntu Tweak
 
+Note: This is only a description before 16.04. After 16.04 the repository cant find.
 For install the Ubuntu Tweak you have to add a repository. This is the ppa:tualatrix/ppa. You do that with the following command:
 
 ```shell
