@@ -46,7 +46,7 @@ You can:
      by the system administrator and exit (you will need to edit
      the file by hand, if so desired).
 ```
-
+Make your choice and the zsh will start.
 
 You can verify again that zsh is set as your default shell.
  
