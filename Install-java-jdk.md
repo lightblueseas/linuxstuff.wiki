@@ -1,4 +1,4 @@
-### Install java jdk
+# Overview
 
 For install the java jdk you have to add a repository. This is the ppa:webupd8team/java. You do that with the following command:
 
@@ -13,7 +13,7 @@ sudo apt-get update
 
 ```
 
-# JDK 8 install
+## JDK 8 install
 
 For install the JDK 8 and set to default you have to execute the following command:
 ```shell
@@ -21,7 +21,7 @@ sudo apt-get install oracle-java8-installer
 sudo apt-get install oracle-java8-set-default
 ```
 
-# JDK 9 install
+## JDK 9 install
 For install the JDK 9 and set to default you have to execute the following command:
 ```shell
 sudo apt-get install oracle-java9-installer
