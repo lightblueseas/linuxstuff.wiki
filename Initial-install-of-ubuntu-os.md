@@ -90,6 +90,12 @@ A detailed install description of Oh-My-Zsh is on this link [github.com/robbyrus
 
 [Install java jdk](https://github.com/lightblueseas/linuxstuff/wiki/Install-java-jdk)
 
+### Install maven
+
+```shell
+sudo apt-get install maven
+```
+
 ### Create default directories 
 
 Now you can create directories for useful IDE's. You do that with the following command:
