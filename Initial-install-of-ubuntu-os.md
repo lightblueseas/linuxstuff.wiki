@@ -128,3 +128,7 @@ For install plugins DO NOT USE the integrated plugin manager. I downloaded once 
 ### Install netbeans
 
 For install netbeans you have to download the os indipendent zip file. Than you can install it to the appropriate directory ~/ides/netbeans/ and any servers(like glassfish or tomcat) to the the appropriate directory ~/dev/servers
+
+```shell
+sudo apt-get install netbeans
+```
