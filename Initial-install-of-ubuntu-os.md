@@ -5,6 +5,7 @@
 ```shell
 sudo apt-get update && sudo apt-get install clipit
 ```
+For configuration of clipit see [here](https://github.com/lightblueseas/linuxstuff/issues/6)
 
 ### Install zsh: You do that with the following command:
 ```shell
