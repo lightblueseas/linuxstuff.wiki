@@ -21,6 +21,8 @@ sudo apt-get install oracle-java8-installer
 sudo apt-get install oracle-java8-set-default
 ```
 
+A detailed install description of install jdk8 on ubuntu is on this link  [webupd8.org jdk8](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+
 ## JDK 9 install
 For install the JDK 9 and set to default you have to execute the following command:
 ```shell
@@ -28,7 +30,7 @@ sudo apt-get install oracle-java9-installer
 sudo apt-get install oracle-java9-set-default
 ```
 
-A detailed install description of install jdk on ubuntu is on this link [webupd8.org](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+A detailed install description of install jdk9 on ubuntu is on this link [webupd8.org jdk9](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
 
 # Set JAVA_HOME
 
