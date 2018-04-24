@@ -29,3 +29,11 @@ sudo apt-get install oracle-java9-set-default
 ```
 
 A detailed install description of install jdk on ubuntu is on this link [webupd8.org](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+
+# Set JAVA_HOME
+
+There are several options to set JAVA_HOME on linux but the prefered options is to set it in the file etc/enviroment as described [here](https://askubuntu.com/questions/175514/how-to-set-java-home-for-java)
+
+```shell
+JAVA_HOME="/usr/lib/jvm/java-8-oracle"
+```
