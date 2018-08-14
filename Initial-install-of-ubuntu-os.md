@@ -123,3 +123,12 @@ For install netbeans you have to download the os indipendent zip file. Than you 
 ```shell
 sudo apt-get install netbeans
 ```
+
+## Install nice editors
+
+There are some editors that i install on my ubuntu installation. One of them is geany. You do that with the following command:
+```shell
+sudo apt-get install geany
+```
+
+sudo apt-get install geany
