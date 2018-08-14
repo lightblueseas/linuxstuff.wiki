@@ -43,9 +43,9 @@ There are several options to set JAVA_HOME on linux but the prefered options is 
 ```shell
 JAVA_HOME="/usr/lib/jvm/java-8-oracle"
 ```
-You can write this line to the file 'etc/environment' from the shell console with the following command:
+You can write this line to the file 'etc/environment' from the shell console and display the content for review with the following commands:
 
 ```shell
 sudo awk 'BEGIN{ printf "JAVA_HOME=\"/usr/lib/jvm/java-8-oracle\"" >> "/etc/environment"  }'
+awk '1' /etc/environment
 ```
-Note: to use with care
