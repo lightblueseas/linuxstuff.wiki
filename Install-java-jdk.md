@@ -38,8 +38,14 @@ A detailed install description of install jdk10 on ubuntu is on this link [linux
 
 # Set JAVA_HOME
 
-There are several options to set JAVA_HOME on linux but the prefered options is to set it in the file etc/enviroment as described [here](https://askubuntu.com/questions/175514/how-to-set-java-home-for-java)
+There are several options to set JAVA_HOME on linux but the prefered options is to set it in the file 'etc/environment' as described [here](https://askubuntu.com/questions/175514/how-to-set-java-home-for-java)
 
 ```shell
 JAVA_HOME="/usr/lib/jvm/java-8-oracle"
 ```
+You can write this line to the file 'etc/environment' from the shell console with the following command:
+
+```shell
+sudo awk 'BEGIN{ printf "JAVA_HOME=\"/usr/lib/jvm/java-8-oracle\"" >> "/etc/environment"  }'
+```
+Note: to use with care
