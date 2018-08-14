@@ -40,3 +40,11 @@ postgres=# \q
 ```
 
 A good and detailed desciption can be found [here](http://suite.opengeo.org/docs/latest/dataadmin/pgGettingStarted/firstconnect.html)
+
+## Install of pgAdmin 3
+
+pgAdmin 3 is a db client for PostgreSQL. You can install it with the following command:
+
+```shell
+sudo apt-get install pgadmin3 
+```
