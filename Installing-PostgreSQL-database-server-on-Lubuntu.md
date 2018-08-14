@@ -38,3 +38,5 @@ set the new pw and than you can quit with the following command(without the 'pos
 ```
 postgres=# \q
 ```
+
+A good and detailed desciption can be found [here](http://suite.opengeo.org/docs/latest/dataadmin/pgGettingStarted/firstconnect.html)
