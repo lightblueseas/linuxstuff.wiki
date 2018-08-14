@@ -4,12 +4,6 @@ You can install rkhunter with the following command:
 ```
 sudo apt-get install rkhunter
 ```
-
-When installed you can check for update of rkhunter with the following command:
-```
-sudo apt-get install rkhunter
-```
-
 After this you can run a check for rootkit and suspect files with the following command:
 ```
 sudo rkhunter --check --pkgmgr dpkg
