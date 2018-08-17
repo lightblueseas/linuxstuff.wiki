@@ -130,5 +130,6 @@ There are some editors that i install on my ubuntu installation. One of them is 
 ```shell
 sudo apt-get install geany
 ```
+## related links
 
-sudo apt-get install geany
+* [Lubuntu install official](https://help.ubuntu.com/community/Lubuntu/Boot_Install_Login)
