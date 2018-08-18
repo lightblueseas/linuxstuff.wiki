@@ -16,3 +16,8 @@ Disk Usage Analyzer, formerly known as Baobab. You can install it with the follo
 sudo apt-get install baobab
 ```
 Here some [help](https://help.ubuntu.com/community/Baobab) and [other tools](https://wiki.ubuntuusers.de/Festplattenbelegung/) for analyse the hard drive
+
+## LXDE Settings links
+
+ * [LXDE Settings](https://wiki.ubuntuusers.de/LXDE_Einstellungen/)(in german)
+
