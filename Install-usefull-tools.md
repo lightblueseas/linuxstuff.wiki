@@ -1,4 +1,23 @@
-### screenshot tools
+## KVM/Virt-Manager
+
+KVM is the Linux kernel's own virtualization. So it's the most stable and universal virtualization option for Linux systems. Follow the official guide to install if you are not familiar with KVM:
+
+ * [KVM-Installation Guide official](https://help.ubuntu.com/community/KVM/Installation)
+
+For my installation(ubuntu 18.04) i used the following commands:
+
+```shell
+sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils
+```
+```shell
+sudo adduser `id -un` kvm
+```
+For install Virt-Manager install it with the following command:
+```shell
+sudo apt-get install virt-manager
+```
+
+## screenshot tools
 
 A good screenshot tool is shutter. You can install it with the following command:
 ```shell
