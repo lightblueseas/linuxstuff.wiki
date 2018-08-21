@@ -1,0 +1,1 @@
+You can disable os shortcuts when idea intellij is running. Therefore you can bind this [python script](https://github.com/lightblueseas/linuxstuff/tree/develop/src/main/scripts/python) were there is also a description README.md file how to use
