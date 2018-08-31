@@ -2,6 +2,8 @@ You can define custom or alternative shortcuts in lubuntu.
 
 For do this you have to extend the file ~/.config/openbox/lubuntu-rc.xml
 
+## Define custom shortcut for call the shutdown dialog
+
 For create a shortcut for call the shutdown dialog with the shortcut "Window Logo + End".
 
 1. Open xml-file ~/.config/openbox/lubuntu-rc.xml
