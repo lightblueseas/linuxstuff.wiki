@@ -20,9 +20,11 @@ For create a shortcut for call the shutdown dialog with the shortcut "Window Log
 ```
 
 4. Save the xml-file ~/.config/openbox/lubuntu-rc.xml
+
 5. Open a terminal and call
 ```shell 
 openbox --reconfigure
 ```
-if this didnt help you can alternative logout and login.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if this didnt help you can alternative logout and login.
+
 6. Now you can use defined custom shortcut
