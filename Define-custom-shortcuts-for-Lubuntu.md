@@ -2,6 +2,8 @@ You can define custom or alternative shortcuts in lubuntu.
 
 For do this you have to extend the file ~/.config/openbox/lubuntu-rc.xml
 
+Note: make a backup from this config file before you make any changes.
+
 ## Define custom shortcut for call the shutdown dialog
 
 For create a shortcut for call the shutdown dialog with the shortcut "Window Logo + End".
@@ -30,3 +32,7 @@ openbox --reconfigure
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if this didnt help you can alternative logout and login.
 
 6. Now you can use defined custom shortcut
+
+##  Define custom shortcut for lock your screen 
+
+[Define custom shortcut for lock your screen](https://github.com/lightblueseas/linuxstuff/wiki/How-To-Lock-Your-Screen-In-Lubuntu-With-Alternative-Shortcut)
