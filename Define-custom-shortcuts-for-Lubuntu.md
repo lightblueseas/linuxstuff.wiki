@@ -1,8 +1,28 @@
+You can define custom or alternative shortcuts in lubuntu.
 
+For do this you have to extend the file ~/.config/openbox/lubuntu-rc.xml
+
+For create a shortcut for call the shutdown dialog with the shortcut "Window Logo + End".
+
+1. Open xml-file ~/.config/openbox/lubuntu-rc.xml
+
+2. Find the keyboard area to set keybind element. 
+
+3. Add following code as last entry in the keyboard area:
  
+ ```xml
     <!-- Alternative for shutdown dialog on "Window Logo + End"-->
     <keybind key="W-End">
       <action name="Execute">
         <command>lxsession-default quit</command>
       </action>
     </keybind>
+```
+
+4. Save the xml-file ~/.config/openbox/lubuntu-rc.xml
+5. Open a terminal and call
+```shell 
+openbox --reconfigure
+```
+if this didnt help you can alternative logout and login.
+6. Now you can use defined custom shortcut
