@@ -67,6 +67,7 @@ Create the git directory and change to it.
 ```shell
 mkdir ~/git && cd git
 ```
+Make sure that your file ~/.gitconfig have the appropriate configuration.
 
 ### Install of Oh-My-Zsh
 
