@@ -49,3 +49,12 @@ You can write this line to the file 'etc/environment' from the shell console and
 sudo awk 'BEGIN{ printf "JAVA_HOME=\"/usr/lib/jvm/java-8-oracle\"" >> "/etc/environment"  }'
 awk '1' /etc/environment
 ```
+The same effect as above have the following commands:
+```shell
+sudo echo "JAVA_HOME=/usr/lib/jvm/java-8-oracle" >> /etc/environment
+source /etc/environment
+```
+Now check if the environment variable JAVA_HOME is correctly set review with the following command:
+```shell
+echo $JAVA_HOME
+```
