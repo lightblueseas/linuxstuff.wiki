@@ -1,3 +1,9 @@
+# cleanup script alias function
+
+Note: only for advanced users. 
+
+This repository contains an alias script for cleaning up your linux systen. You can see the content of this script [here](https://github.com/lightblueseas/linuxstuff/blob/develop/src/main/resources/.tweak.sh). This script clean up all needed system temporary files that are not needed and also cleans up the boot section from obsolet kernels.
+
 # Removing partial packages
 
 The autoremove command removes packages that are installed as dependencies with the original package. To remove this packages type the  following command:
