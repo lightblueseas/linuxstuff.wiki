@@ -32,9 +32,9 @@ sudo apt-get install oracle-java9-set-default
 
 A detailed install description of install jdk9 on ubuntu is on this link [webupd8.org jdk9](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
 
-## JDK 10 install
+## JDK higher then version 9 install
 
-A detailed install description of install jdk10 on ubuntu is on this link [linuxuprising.com jdk10](https://www.linuxuprising.com/2018/04/install-oracle-java-10-in-ubuntu-or.html)
+A detailed install description of install jdk higher then version 9 on ubuntu is on this link [digitalocean.com install jdk](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)
 
 # Set JAVA_HOME
 
