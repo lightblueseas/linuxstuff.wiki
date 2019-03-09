@@ -68,3 +68,7 @@ sudo apt-get install gimp-plugin-registry
 
  * [LXDE Settings](https://wiki.ubuntuusers.de/LXDE_Einstellungen/)(in german)
 
+## Shotwell
+
+* [Shotwell](https://wiki.ubuntuusers.de/Shotwell/)(in german)
+
