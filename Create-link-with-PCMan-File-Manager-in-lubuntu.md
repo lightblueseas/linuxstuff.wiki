@@ -22,3 +22,15 @@ Comment=IntelliJ IDEA is a Java integrated development environment for developin
 Exec=/home/astrapi69/ides/intellij/idea-IU-182.4129.33/bin/idea.sh
 Icon=/home/astrapi69/ides/intellij/idea.png
 ```
+And for android-studio:
+
+```
+[Desktop Entry]
+Type=Application
+Name=Android Studio
+GenericName=IDE
+Comment=Android Studio is a Java integrated development environment for developing software for mobile devices
+Exec=/opt/android-studio/bin/studio.sh
+Icon=/opt/android-studio/bin/studio.png
+```
+
