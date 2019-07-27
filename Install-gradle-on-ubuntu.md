@@ -32,3 +32,13 @@ drwxr-xr-x  2 root root   4096 Feb  1  1980 media
 drwxr-xr-x 45 root root   4096 Feb  1  1980 samples
 drwxr-xr-x 86 root root   4096 Feb  1  1980 src
 ```
+# Set environment variable GRADLE_HOME
+
+There are several options to set environment variables on linux but the prefered option is to set it in the file 'etc/environment' 
+```shell
+sudo echo "GRADLE_HOME=/opt/gradle/gradle-5.5.1" >> /etc/environment
+source /etc/environment
+```
+
+```shell
+```
