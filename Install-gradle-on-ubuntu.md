@@ -47,4 +47,4 @@ insert the following:
 ```shell
 export PATH=${GRADLE_HOME}/bin:${PATH}
 ```
-write and quit with `:wq!`
+write and quit with `:wq!`. The gradle.sh will be sourced by the next shell start.
