@@ -16,3 +16,19 @@ Check that the gradle files are extracted:
 ```shell
 ls -al /opt/gradle/gradle-5.5.1
 ```
+
+The output should look similar like the following:
+```shell
+drwxr-xr-x  9 root root   4096 Feb  1  1980 .
+drwxr-xr-x  3 root root   4096 Jul 27 11:08 ..
+drwxr-xr-x  2 root root   4096 Feb  1  1980 bin
+drwxr-xr-x  5 root root   4096 Feb  1  1980 docs
+-rw-r--r--  1 root root 163129 Feb  1  1980 getting-started.html
+drwxr-xr-x  2 root root   4096 Feb  1  1980 init.d
+drwxr-xr-x  3 root root   4096 Feb  1  1980 lib
+-rw-r--r--  1 root root  55261 Feb  1  1980 LICENSE
+drwxr-xr-x  2 root root   4096 Feb  1  1980 media
+-rw-r--r--  1 root root    802 Feb  1  1980 NOTICE
+drwxr-xr-x 45 root root   4096 Feb  1  1980 samples
+drwxr-xr-x 86 root root   4096 Feb  1  1980 src
+```
