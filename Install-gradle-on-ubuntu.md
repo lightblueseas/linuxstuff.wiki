@@ -48,3 +48,32 @@ insert the following:
 export PATH=${GRADLE_HOME}/bin:${PATH}
 ```
 write and quit with `:wq!`. The gradle.sh will be sourced by the next shell start.
+
+Now we have to make the gradle.sh executable with the following command:
+```shell
+sudo chmod +x /etc/profile.d/gradle.sh
+source /etc/profile.d/gradle.sh
+```
+# Verify the gradle installation
+
+To verify that the installation have be successful we can execute the following command:
+```shell
+gradle -v
+```
+
+The output should look similar like the following:
+```shell
+------------------------------------------------------------
+Gradle 5.5.1
+------------------------------------------------------------
+
+Build time:   2019-07-10 20:38:12 UTC
+Revision:     3245f748c7061472da4dc184991919810f7935a5
+
+Kotlin:       1.3.31
+Groovy:       2.5.4
+Ant:          Apache Ant(TM) version 1.9.14 compiled on March 12 2019
+JVM:          11.0.3 (Ubuntu 11.0.3+7-Ubuntu-1ubuntu219.04.1)
+OS:           Linux 5.0.0-21-generic amd64
+```
+Thats it. You have installed gradle.
