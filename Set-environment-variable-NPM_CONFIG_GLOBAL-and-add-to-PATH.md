@@ -26,6 +26,10 @@ Now we have to make the npm-global.sh executable with the following command:
 sudo chmod +x /etc/profile.d/npm-global.sh
 source /etc/profile.d/npm-global.sh
 ```
+Now we will change the owner of npm's directories to the name of the current user with the following command:
+```shell
+ sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
+```
 # Verify the gradle installation
 
 To verify that the installation has been successful we can execute the following command:
