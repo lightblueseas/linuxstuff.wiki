@@ -1,10 +1,10 @@
 # preconditions
 
-In order to install gradle on ubuntu you need sudo privileges.
+In order to install Gradle on ubuntu, you need sudo privileges.
 
 * First you have to install the JDK. [Install java jdk](https://github.com/lightblueseas/linuxstuff/wiki/Install-java-jdk)
 
-* Download gradle release in the user temp folder:
+* Download Gradle release in the user temp folder:
 ```shell
 wget https://services.gradle.org/distributions/gradle-5.5.1-all.zip -P ~/tmp
 ```
@@ -12,7 +12,7 @@ Now we can extract the zip file in the `/opt/gradle` directory:
 ```shell
 sudo unzip -d /opt/gradle ~/tmp/gradle-5.5.1-all.zip
 ```
-Check that the gradle files are extracted:
+Check that the Gradle files are extracted:
 ```shell
 ls -al /opt/gradle/gradle-5.5.1
 ```
@@ -34,7 +34,7 @@ drwxr-xr-x 86 root root   4096 Feb  1  1980 src
 ```
 # Set environment variable GRADLE_HOME and add to PATH
 
-There are several options to set environment variables on linux but the prefered option is to set it in the file 'etc/environment' 
+There are several options to set environment variables on Linux but the preferred option is to set it in the file 'etc/environment' 
 ```shell
 sudo echo "GRADLE_HOME=\"/opt/gradle/gradle-5.5.1\"" >> /etc/environment
 source /etc/environment
@@ -56,12 +56,12 @@ source /etc/profile.d/gradle.sh
 ```
 # Verify the gradle installation
 
-To verify that the installation have be successful we can execute the following command:
+To verify that the installation has been successful we can execute the following command:
 ```shell
 gradle -v
 ```
 
-The output should look similar like the following:
+The output should look similar to the following:
 ```shell
 ------------------------------------------------------------
 Gradle 5.5.1
@@ -76,4 +76,4 @@ Ant:          Apache Ant(TM) version 1.9.14 compiled on March 12 2019
 JVM:          11.0.3 (Ubuntu 11.0.3+7-Ubuntu-1ubuntu219.04.1)
 OS:           Linux 5.0.0-21-generic amd64
 ```
-Thats it. You have installed gradle.
+That's it. You have installed Gradle.
