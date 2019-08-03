@@ -36,7 +36,7 @@ drwxr-xr-x 86 root root   4096 Feb  1  1980 src
 
 There are several options to set environment variables on Linux but the preferred option is to set it in the file 'etc/environment' 
 ```shell
-sudo echo "GRADLE_HOME=\"/opt/gradle/gradle-5.5.1\"" >> /etc/environment
+sudo awk 'BEGIN{ printf "GRADLE_HOME=\"/opt/gradle/gradle-5.5.1\"" >> "/etc/environment"  }'
 source /etc/environment
 ```
 Now we have to configure the PATH environment variable to include the Gradle bin directory. Therefore we create a new shell file named gradle.sh inside of the /etc/profile.d/ directory.
