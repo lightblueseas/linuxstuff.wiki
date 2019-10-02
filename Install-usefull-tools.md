@@ -78,6 +78,6 @@ For install follow the steps described in the [project page](http://squirrel-sql
 
 # Hint for desktop file from squirrel-sql
 
-In the last version of squirrel-sql on ubuntu the icon from the desktop file could not be rendered. The solution of this problem is to change the icon file suffix from .ico to .png
+In the last version of squirrel-sql on ubuntu the icon from the desktop file could not be rendered. The solution of this problem is to change the icon file suffix from .ico to .png in the desktop file in path ~/.local/share/applications
 
 ## 
