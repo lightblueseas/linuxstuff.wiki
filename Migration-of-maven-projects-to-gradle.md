@@ -77,3 +77,7 @@ gradle dependencyUpdates
 
 
 For more information go to the gradle plugin [page](https://github.com/ben-manes/gradle-versions-plugin)
+
+# Migrate from maven-deploy-plugin
+
+To publish the project see the documentation of the user guide from [Maven Publish Plugin](https://docs.gradle.org/current/userguide/publishing_maven.html) from the gradle home page.
