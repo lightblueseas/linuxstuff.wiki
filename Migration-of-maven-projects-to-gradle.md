@@ -80,4 +80,17 @@ For more information go to the gradle plugin [page](https://github.com/ben-manes
 
 # Migrate from maven-deploy-plugin
 
+In maven we are using the great maven plugin: maven-scm-publish-plugin
+That executes everything automatically.
+
+In gradle we have to execute the following command:
+
+```
+gradle publish
+```
+
 To publish the project see the documentation of the user guide from [Maven Publish Plugin](https://docs.gradle.org/current/userguide/publishing_maven.html) from the gradle home page.
+
+Note: with gradle we have also close and release in sonatype in two steps after the command above.
+
+After this two steps is the release in the maven repository available.
