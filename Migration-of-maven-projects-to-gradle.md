@@ -47,7 +47,7 @@ license {
 
 For check if the license header need an update execute the command:
 ```
-gradle licenseFormat
+gradle licenseFormatTest
 ```
 
 For update the license header execute the command:
