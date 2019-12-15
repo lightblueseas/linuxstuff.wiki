@@ -40,7 +40,9 @@ license {
               "**/*.editorconfig",
               "**/*.lombok.config",
               "src/test/resources/**",
-              "src/main/resources/**"])
+              "src/main/resources/**",
+              "out/**",
+              "build/**"])
 }
 
 ```
