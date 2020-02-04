@@ -1,3 +1,33 @@
+# Introduction
+
+A good entry point for get started you can find on my [medium.com](https://medium.com/@aster.raptis/migrate-a-maven-project-to-gradle-2f276c4a070e) post.
+
+When you have CI like travis.com you have also commit the two files in the gradle directory which is in the main project directory:
+```
+/gradle/wrapper/gradle-wrapper.jar
+/gradle/wrapper/gradle-wrapper.properties
+```
+add them to the git repository
+```
+git add -f gradle/wrapper/gradle-wrapper.jar
+git add -f gradle/wrapper/gradle-wrapper.properties
+```
+and make gradlew file and gradle-wrapper.jar executable
+```
+chmod +x gradlew
+chmod +x gradle/wrapper/gradle-wrapper.jar
+```
+
+# clean up maven files
+
+Now you can delete the maven related files and of course eclipse launch scripts from maven. I have my launch scripts in the directory /src/launch
+```
+pom.xml
+/target
+/src/launch
+```
+After that is done you can push the feature branch and see if the travis builds successfully. If that's the case than you can merge you feature branch with develop branch.
+
 # Migrate license-maven-plugin
 
 In maven we are using the great maven plugin: com.mycila:license-maven-plugin:3.0
