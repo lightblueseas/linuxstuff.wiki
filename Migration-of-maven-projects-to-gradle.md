@@ -17,6 +17,7 @@ and make gradlew file and gradle-wrapper.jar executable
 chmod +x gradlew
 chmod +x gradle/wrapper/gradle-wrapper.jar
 ```
+Don't forget to add any Environment Variables at https://travis-ci.org/username/project/settings that can break your build
 
 # clean up maven files
 
