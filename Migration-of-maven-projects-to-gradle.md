@@ -17,6 +17,15 @@ and make gradlew file and gradle-wrapper.jar executable
 chmod +x gradlew
 chmod +x gradle/wrapper/gradle-wrapper.jar
 ```
+To simple up this process you can create a migration shell script for this issue that looks as follows:
+```
+#!/usr/bin/env sh
+git add -f gradle/wrapper/gradle-wrapper.jar
+git add -f gradle/wrapper/gradle-wrapper.properties
+chmod +x gradlew
+chmod +x gradle/wrapper/gradle-wrapper.jar
+```
+
 Don't forget to add any Environment Variables at https://travis-ci.org/username/project/settings that can break your build
 
 # clean up maven files
