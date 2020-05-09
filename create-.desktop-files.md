@@ -1,0 +1,1 @@
+Here the latest news about the [.desktop files](https://askubuntu.com/questions/1187934/cannot-launch-desktop-files-opens-with-text-editor-instead)
