@@ -1,12 +1,8 @@
-# Install with SDKMAN!
+# Install gradle with SDKMAN!
 
-First you have to install [SDKMAN!](https://sdkman.io/install) with the following command:
+The description how to install SDKMAN! can be found [here](https://github.com/lightblueseas/linuxstuff/wiki/Install-SDKMAN!) with the following command:
 
-```shell
-curl -s "https://get.sdkman.io" | bash
-```
-
-The above command will install SDKMAN! Now you can install gradle with the following command:
+If you have installed SDKMAN! you can now install gradle with the following command:
 
 ```shell
 sdk install gradle 5.6.4
