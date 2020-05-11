@@ -34,6 +34,10 @@ sdk default java 8.0.252-open
 
 So easy. 
 
+If you want to set the path for a specific JDK(for instance in an ide like eclipse) there are saved at
+```
+~/.sdkman/candidates/java
+```  
 
 # Install from repository ppa:webupd8team
 
