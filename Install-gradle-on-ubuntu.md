@@ -1,4 +1,24 @@
-# preconditions
+# Install with SDKMAN!
+
+First you have to install [SDKMAN!](https://sdkman.io/install) with the following command:
+
+```shell
+curl -s "https://get.sdkman.io" | bash
+```
+
+The above command will install SDKMAN! Now you can install gradle with the following command:
+
+```shell
+sdk install gradle 5.6.4
+```
+
+As next step you can check the gradle installation. Enter the following command:
+
+```shell
+gradle -v
+```
+
+# Install manually
 
 In order to install Gradle on ubuntu, you need sudo privileges.
 
@@ -6,15 +26,15 @@ In order to install Gradle on ubuntu, you need sudo privileges.
 
 * Download Gradle release in the user temp folder:
 ```shell
-wget https://services.gradle.org/distributions/gradle-5.5.1-all.zip -P ~/tmp
+wget https://services.gradle.org/distributions/gradle-5.6.4-all.zip -P ~/tmp
 ```
 Now we can extract the zip file in the `/opt/gradle` directory:
 ```shell
-sudo unzip -d /opt/gradle ~/tmp/gradle-5.5.1-all.zip
+sudo unzip -d /opt/gradle ~/tmp/gradle-5.6.4-all.zip
 ```
 Check that the Gradle files are extracted:
 ```shell
-ls -al /opt/gradle/gradle-5.5.1
+ls -al /opt/gradle/gradle-5.6.4
 ```
 
 The output should look similar like the following:
@@ -64,7 +84,7 @@ gradle -v
 The output should look similar to the following:
 ```shell
 ------------------------------------------------------------
-Gradle 5.5.1
+Gradle 5.6.4
 ------------------------------------------------------------
 
 Build time:   2019-07-10 20:38:12 UTC
