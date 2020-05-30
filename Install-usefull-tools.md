@@ -1,3 +1,15 @@
+# copyq
+
+A real good clipboard manager is copyq. You can use it on multiply operating system like windows and of course linux. So here the short description how to install this tool on ubuntu.
+
+```shell
+sudo apt install copyq
+```
+Follow the official guide to install copyq follow the bellow link:
+
+ * [copyq-Installation Guide official](https://copyq.readthedocs.io/en/latest/installation.html)
+
+
 ## KVM/Virt-Manager
 
 KVM is the Linux kernel's own virtualization. So it's the most stable and universal virtualization option for Linux systems. Follow the official guide to install if you are not familiar with KVM:
