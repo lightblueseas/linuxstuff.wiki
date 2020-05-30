@@ -5,7 +5,7 @@ A real good clipboard manager is copyq. You can use it on multiply operating sys
 ```shell
 sudo apt install copyq
 ```
-Follow the official guide to install copyq follow the bellow link:
+For detailed information go to the official guide to install copyq:
 
  * [copyq-Installation Guide official](https://copyq.readthedocs.io/en/latest/installation.html)
 
