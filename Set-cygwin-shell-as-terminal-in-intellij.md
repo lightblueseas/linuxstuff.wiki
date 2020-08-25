@@ -2,8 +2,11 @@
 
 You can set the cygwin shell as terminal in intellij by open the dialog for 'Settings... -> Tools -> Terminal -> Applicaiton settings -> Shell path' and insert the following value:
 
-"$cygwinpath\bin\sh" -lic "source ~/.bash_profile; cd ${OLDPWD-.}; bash"
+`"$cygwinpath\bin\sh" -lic "source ~/.bash_profile; cd ${OLDPWD-.}; bash"`
 
 Where $cygwinpath is the path where you install cygwin.
+Here a real world example:
+
+`"c:\cygwin64\bin\sh" -lic "source ~/.bash_profile; cd ${OLDPWD-.}; bash"`
 
 Inspired by [intellij-support](https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000056510-cygwin-bash) from the answer of Esgorbachev
