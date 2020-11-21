@@ -16,3 +16,7 @@ Here is template where you can modify to your needs for import your remote git r
 # Migration of maven projects to gradle
 
 Here is a description how to migrate maven project to gradle [Migration2GradleGuide](https://github.com/lightblueseas/linuxstuff/wiki/Migration-of-maven-projects-to-gradle)
+
+# Create link with PCMan File Manager in lubuntu 
+
+[.desktop](https://github.com/lightblueseas/linuxstuff/wiki/Create-link-with-PCMan-File-Manager-in-lubuntu)
