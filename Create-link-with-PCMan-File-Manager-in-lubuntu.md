@@ -34,4 +34,7 @@ Exec=/opt/android-studio/bin/studio.sh
 Icon=/opt/android-studio/bin/studio.png
 ```
 
+Now you only have to copy your created desktop file to the directory ```/usr/share/applications``` so any user can use it(you need root permissions for that), or if you want that only the current user to have access to it copy the directory ```~/.local/share/applications```.
+
+
 More information on [askubuntu.com](https://askubuntu.com/questions/281293/creating-a-desktop-file-for-a-new-application)
