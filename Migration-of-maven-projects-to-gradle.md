@@ -137,7 +137,7 @@ Note: with gradle we have also close and release in sonatype in two steps after 
 
 After this two steps is the release in the maven repository available.
 
-# Go back to maven 
+# Migrate back to maven 
 
 If you want to revert your gradle project back to maven project for what reason ever, or you have a requirement for it then you have to import the maven-plugin into your build.gradle file.
 
@@ -150,4 +150,14 @@ This enables gradle to run the 'install' command.
 ```
 gradle install
 ```
+
+That generates the corresponding files like the jar file, pom-default.xml file and a manifest file in the build directory of the gradle project.
+
+* The jar file is in the build/libs directory
+* The pom file is in the build/poms directory
+* The manifest files is in the build/tmp/jar directory
+
+So for now you have everything you need to migrate back to maven
+
+But you can also configure what to generate by configure it in the build.gradle file in the 'install' task
 
