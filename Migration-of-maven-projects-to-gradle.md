@@ -159,5 +159,5 @@ That generates the corresponding files like the jar file, pom-default.xml file a
 
 So for now you have everything you need to migrate back to maven
 
-But you can also configure what to generate by configure it in the build.gradle file in the 'install' task
+But you can also configure what the maven-plugin to generate by configure it in the build.gradle file in the 'install' task
 
