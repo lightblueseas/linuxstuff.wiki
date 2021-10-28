@@ -136,3 +136,18 @@ To publish the project see the documentation of the user guide from [Maven Publi
 Note: with gradle we have also close and release in sonatype in two steps after the command above.
 
 After this two steps is the release in the maven repository available.
+
+# Go back to maven 
+
+If you want to revert your gradle project back to maven project for what reason ever, or you have a requirement for it then you have to import the maven-plugin into your build.gradle file.
+
+```
+apply plugin: 'maven'
+```
+
+This enables gradle to run the 'install' command. 
+
+```
+gradle install
+```
+
