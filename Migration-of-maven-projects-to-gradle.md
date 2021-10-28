@@ -161,3 +161,7 @@ So for now you have everything you need to migrate back to maven
 
 But you can also configure what the maven-plugin to generate by configure it in the build.gradle file in the 'install' task
 
+Alternative you can  use the maven-publish plugin.
+
+It does have similar features and is the recommended way to do it.
+
