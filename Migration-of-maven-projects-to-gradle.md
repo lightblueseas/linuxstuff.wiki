@@ -99,6 +99,27 @@ gradle licenseFormat
 
 For more information go to the gradle plugin [page](https://github.com/hierynomus/license-gradle-plugin)
 
+# extract version into gradle.properties
+
+As first step you have to download the repository [gradle-migration-data](https://github.com/astrapi69/gradle-migration-data).
+Then go to the unit test GradleRunConfigurationsCopierTest#testCopyIdeaRunConfigurations and configure the source and the target paths.
+
+The sourceProjectName you can let it as it is.
+
+Set the targetProjectName to your project name that have to be the same as the folder name from your new migrated gradle project.
+Set the sourceGithubUser to the parent directory from repository 'gradle-migration-data'. For instance if you downloaded it to the directory: 
+/home/foouser/git/githubfoouser/gradle-migration-data
+
+Then the parent directory is 'githubfoouser'
+
+Set the sourceProjectDirNamePrefix to the rest of you path, on our example above the sourceProjectDirNamePrefix is '/home/foouser/git/'
+
+The same for the targetGithubUser and the targetProjectDirNamePrefix for the target project.
+
+There are also flags for runConfigurationsInSameFolder and onlyRunConfigurations.
+
+If all set run the unit test GradleRunConfigurationsCopierTest#testCopyIdeaRunConfigurations. This will generate the gradle.properties with the corresponding versions
+
 # Migrate the Versions Maven Plugin
 
 In maven we are using the great maven plugin: org.codehaus.mojo:versions-maven-plugin:2.7
