@@ -182,7 +182,61 @@ So for now you have everything you need to migrate back to maven
 
 But you can also configure what the maven-plugin to generate by configure it in the build.gradle file in the 'install' task
 
-Alternative you can  use the maven-publish plugin.
+Alternative you can use the maven-publish plugin. It does have similar features and is the recommended way to do it.
 
-It does have similar features and is the recommended way to do it.
+You can import the maven-publish plugin with the following statement into your build.gradle file.
 
+```
+apply plugin: 'maven-publish'
+```
+
+Here is an simple example for the configuration:
+
+```
+publishing {
+    publications {
+        maven(MavenPublication) {
+            groupId = 'io.github.astrapi69'
+            artifactId = 'jgeohash'
+            version = '2.5'
+
+            from components.java
+        }
+    }
+}
+```
+You can extract all values to the gradle.properties
+
+```
+projectVersion=2.5
+groupPackage=io.github.astrapi69
+```
+and then it looks like the following:
+
+```
+publishing {
+    publications {
+        maven(MavenPublication) {
+            groupId = '$groupPackage'
+            artifactId = '$rootProject.name'
+            version = '$projectVersion'
+
+            from components.java
+        }
+    }
+}
+```
+
+This enables gradle to run the 'publish' and the 'publishMavenJavaPublicationToMavenLocal' command. 
+
+```
+gradle publish
+```
+or
+```
+gradle publishMavenJavaPublicationToMavenLocal
+```
+
+That generates the corresponding files like the jar file, pom-default.xml file and a manifest file in the '/build/publications/mavenJava' directory of the gradle project.
+
+The complete documentation is on the [docs.gradle.org](https://docs.gradle.org/current/userguide/publishing_maven.html) site.
