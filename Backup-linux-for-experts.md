@@ -46,10 +46,10 @@ I dit not use the pipe viewer for the backup process but will use it for demonst
 Now we play the just created image to the new device with the following commands:
 ```shell
 ➜  ~ sudo dd if=/media/astrapi69/backups/csl2/nvme0n1p5.img | pv |sudo dd of=/dev/sda1
-718123008+0 Datensätze ein] [                                                                                  <=>                        ]
+718123008+0 Datensätze ein] [                                               <=>                        ]
 718123008+0 Datensätze aus
 367678980096 Bytes (368 GB, 342 GiB) kopiert, 9662,28 s, 38,1 MB/s
- 342GiB 2:41:02 [36,3MiB/s] [                                                                                     <=>                     ]
+ 342GiB 2:41:02 [36,3MiB/s] [                                                  <=>                     ]
 718123008+0 Datensätze ein
 718123008+0 Datensätze aus
 367678980096 Bytes (368 GB, 342 GiB) kopiert, 9664,15 s, 38,0 MB/s
