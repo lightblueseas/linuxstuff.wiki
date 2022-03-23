@@ -1,13 +1,28 @@
 If you hard-disk where Ubuntu is installed isn't too big, you can try booting from a live cd (any linux distro will do) and running:
 ```shell
-    dd if=/dev/sda of=/path/to/external/hardisk/mybackupfile
+dd if=/dev/sda of=/path/to/external/hardisk/mybackupfile
 ```
 This makes a backup of your whole hard-disk, not just Ubuntu, and it'll also do all the empty bytes, but it's the only solution I can think of. To restore the backup, use:
 ```shell
-  dd if=/path/to/external/harddisk/mybackupfile of=/dev/sda
+dd if=/path/to/external/harddisk/mybackupfile of=/dev/sda
 ```
 
 Solution took from [askubuntu.com](https://askubuntu.com/a/80717/761394)
+
+# Monitor dd
+
+You can monitor the dd operations by installing the pipe viewer 
+
+```shell
+sudo apt-get install pv
+```
+
+There after you can run dd as follows:
+
+```shell
+dd if=/dev/sda | pv | dd of=/path/to/external/hardisk/mybackupfile
+5,63MB 0:00:05 [ 124kB/s] [   <=>                     ]
+```
 
 # Examples
 
