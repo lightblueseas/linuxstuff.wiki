@@ -7,4 +7,17 @@ This makes a backup of your whole hard-disk, not just Ubuntu, and it'll also do 
   dd if=/path/to/external/harddisk/mybackupfile of=/dev/sda
 ```
 
+Here is an example where i copy my m2-drive with the name:'/dev/nvme0n1p5' to an external usb-drive with path: '/media/astrapi69/backups/csl2/nvme0n1p5.img'. Here is the output:
+
+```
+dd if=/dev/nvme0n1p5 of=/media/astrapi69/backups/csl2/nvme0n1p5.img
+dd: konnte '/dev/nvme0n1p5' nicht öffnen: Keine Berechtigung
+➜  ~ sudo dd if=/dev/nvme0n1p5 of=/media/astrapi69/backups/csl2/nvme0n1p5.img
+[sudo] Passwort für astrapi69: 
+718123008+0 Datensätze ein
+718123008+0 Datensätze aus
+367678980096 Bytes (368 GB, 342 GiB) kopiert, 1685,36 s, 218 MB/s
+```
+The first attempt did not have sudo permission so it failed, but the second command succeded and copied my m2-drive in 30 minutes.
+
 Solution took from [askubuntu.com](https://askubuntu.com/a/80717/761394)
