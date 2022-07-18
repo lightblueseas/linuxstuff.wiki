@@ -1,11 +1,11 @@
 # initial install of ubuntu os with usefull tools for development
 
-### Install clip it. You do that with the following command:
+### Install copyq. You do that with the following command:
 
 ```shell
-sudo apt-get update && sudo apt-get install clipit
+sudo apt-get update && sudo apt-get install copyq
 ```
-For configuration of clipit see [here](https://github.com/lightblueseas/linuxstuff/issues/6)
+
 
 ### Install zsh: You do that with the following command:
 ```shell
