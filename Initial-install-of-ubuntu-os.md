@@ -94,15 +94,16 @@ sudo apt-get install maven
 
 ### Create default directories 
 
-Now you can create directories for useful IDE's. You do that with the following command:
+Create directories for development(~/dev), workspaces(~/dev/wss), servers(~/dev/servers), temporary files(~/dev/tmp) and for application with no installation process apps(~/dev/apps) and. You do that with the following command:
 ```shell
-mkdir ~/ides && mkdir ~/ides/eclipse && mkdir ~/ides/netbeans && mkdir ~/ides/jedit && mkdir ~/ides/androidstudios
+mkdir ~/dev && mkdir ~/dev/wss && mkdir ~/dev/servers && mkdir ~/dev/git && mkdir ~/dev/tmp && mkdir ~/dev/apps
 ```
 
-Create directories for workspaces(wss), tmp, apps and development(dev). You do that with the following command:
+Now you can create directories for useful IDE's. You do that with the following command:
 ```shell
-mkdir ~/wss && mkdir ~/dev && mkdir ~/dev/servers && mkdir ~/dev/git && mkdir ~/tmp && mkdir ~/apps
+mkdir ~/dev/ides && mkdir ~/dev/ides/eclipse && mkdir ~/dev/ides/netbeans && mkdir ~/dev/ides/jedit && mkdir ~/dev/ides/androidstudios
 ```
+
 ## Install IDE's
 
 ### Install jedit
