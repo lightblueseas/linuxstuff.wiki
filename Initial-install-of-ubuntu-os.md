@@ -108,7 +108,7 @@ mkdir ~/dev/ide && mkdir ~/dev/ide/eclipse && mkdir ~/dev/ide/netbeans && mkdir 
 
 ### Install jedit
 
-To install jedit download the java installer from jedit.org. The link for version 5.3.0 is [http://sourceforge.net/projects/jedit/files/jedit/5.3.0/jedit5.3.0install.jar/download](http://sourceforge.net/projects/jedit/files/jedit/5.3.0/jedit5.3.0install.jar/download)
+To install jedit download the java installer from jedit.org. Here is the link for the [latest jedit version](https://sourceforge.net/projects/jedit/files/latest/download)
 
 For install plugins DO NOT USE the integrated plugin manager. I downloaded once from the plugin manager and many plugins does not load. So download every plugin that you really need manually.
 
