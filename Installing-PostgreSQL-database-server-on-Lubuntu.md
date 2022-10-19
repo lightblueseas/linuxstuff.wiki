@@ -27,14 +27,25 @@ then your connected with the postgres server shell. This looks something like th
 postgres=# 
 ```
 
-than you can set the password with the following command(without the 'postgres=#'-prefix):
+than you can set the password with the following command:
+
+```
+\password postgres
+```
+that looks at the shell as following:
+
 ```
 postgres=# \password postgres
 Enter new password: [enter the new password]
 Enter it again: [retype the new password]
 ```
 
-set the new pw and than you can quit with the following command(without the 'postgres=#'-prefix):
+enter the password twice and you can than quit with the following command:
+
+```
+\q
+```
+that looks at the shell as following:
 ```
 postgres=# \q
 ```
