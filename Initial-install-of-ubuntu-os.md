@@ -84,13 +84,11 @@ A detailed install description of Oh-My-Zsh is on this link [github.com/robbyrus
 
 ### Install java jdk
 
-[Install java jdk](https://github.com/lightblueseas/linuxstuff/wiki/Install-java-jdk)
+[install java jdk](https://github.com/lightblueseas/linuxstuff/wiki/Install-java-jdk)
 
 ### Install maven
 
-```shell
-sudo apt-get install maven
-```
+[install maven](https://github.com/lightblueseas/linuxstuff/wiki/Install-maven)
 
 ### Create default directories 
 
