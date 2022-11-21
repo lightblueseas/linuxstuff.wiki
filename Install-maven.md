@@ -8,3 +8,10 @@ sudo apt-get install maven
 ```shell
 sudo pacman -S maven
 ```
+
+# verify
+
+```shell
+mvn -version
+
+```
