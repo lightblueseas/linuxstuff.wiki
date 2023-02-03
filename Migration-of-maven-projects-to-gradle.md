@@ -180,7 +180,9 @@ That generates the corresponding files like the jar file, pom-default.xml file a
 
 So for now you have everything you need to migrate back to maven
 
-But you can also configure what the maven-plugin to generate by configure it in the build.gradle file in the 'install' task
+But you can also configure what the maven-plugin to generate by configure it in the build.gradle file in the 'install' task.
+
+The legacy maven gradle plugin is only till version 6.x available and is removed from version 7.x and above. 
 
 Alternative you can use the maven-publish plugin. It does have similar features and is the recommended way to do it.
 
