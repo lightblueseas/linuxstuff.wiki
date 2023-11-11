@@ -1,12 +1,13 @@
-Create directories for 
+Create directories for the development:
 
-* development (~/dev) 
+* main development directory (~/dev) 
 * application with no installation process apps(~/dev/app)
 * documents (~/dev/doc)
 * git (~/dev/git) 
 * keystores (~/dev/keystore) 
-* servers(~/dev/server) 
-* temporary files(~/dev/tmp) && (~/dev/temp)
+* servers (~/dev/server) 
+* temporary files (~/dev/tmp)
+* more temporary files (~/dev/temp)
 * workspaces (~/dev/wss) 
 
  You do that with the following command:
