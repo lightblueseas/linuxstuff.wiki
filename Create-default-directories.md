@@ -1,4 +1,12 @@
-Create directories for development(~/dev), workspaces(~/dev/wss), servers(~/dev/servers), temporary files(~/dev/tmp) and for application with no installation process apps(~/dev/apps) and. You do that with the following command:
+Create directories for 
+
+* development (~/dev) 
+* workspaces (~/dev/wss) 
+* servers(~/dev/server) 
+* temporary files(~/dev/tmp) 
+* application with no installation process apps(~/dev/app)
+
+ You do that with the following command:
 ```shell
 mkdir ~/dev && mkdir ~/dev/wss && mkdir ~/dev/server && mkdir ~/dev/git && mkdir ~/dev/tmp && mkdir ~/dev/app
 ```
