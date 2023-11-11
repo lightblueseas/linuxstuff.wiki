@@ -1,5 +1,21 @@
 # Installation of package manager SDKMAN!
 
+Precondition is that you have curl and zip installed on your system.
+
+For install curl on your system run following command:
+
+```shell
+sudo apt-get install curl
+```
+
+For install curl on your system run following command:
+
+```shell
+sudo apt install zip
+```
+
+Now you are ready to install the package manager SDKMAN!
+
 For ubuntu you can install it with the following command:
 
 ```shell
