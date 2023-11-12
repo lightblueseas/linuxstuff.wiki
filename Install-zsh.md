@@ -47,3 +47,6 @@ echo $SHELL
 ```
 this should be the output: 
 /usr/bin/zsh
+
+
+A detailed install description of zsh is on this link [official install oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH)
