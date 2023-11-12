@@ -21,14 +21,19 @@ For ubuntu you can install it with the following command:
 ```shell
 curl -s "https://get.sdkman.io" | bash
 ```
-
-Check the installation with the following command:
+when the installation process has finished you can check the installation with the following command:
 ```shell
 sdk version
 ```
+if nothing shows then close the current terminal and open a new and try again.
+```shell
+sdk version
+```
+
 If all went well, the current version should be displayed. Something like:
 ```shell
-SDKMAN 5.8.1+484
+script: 5.18.2
+native: 0.4.3
 ```
 
 For detailed information on how to install [SDKMAN!](https://sdkman.io/install) see the official site. 
