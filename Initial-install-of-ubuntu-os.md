@@ -1,11 +1,8 @@
 # initial install of ubuntu os with usefull tools for development
 
-### Install copyq. You do that with the following command:
+### Install copyq. 
 
-```shell
-sudo apt-get update && sudo apt-get install copyq
-```
-
+[install copyq](https://github.com/lightblueseas/linuxstuff/wiki/Install-copyq)
 
 ### Install zsh: You do that with the following command:
 ```shell
