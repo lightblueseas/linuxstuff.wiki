@@ -1,6 +1,4 @@
-### Install copyq
-
-You do that with the following command:
+You can install copyq with the following commands:
 
 for debian and ubuntu
 
