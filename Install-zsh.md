@@ -53,4 +53,4 @@ echo $SHELL
 ```
 
 
-A detailed install description of zsh is on this link [official install oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH)
+A detailed install description of zsh is on this link [install of zsh on oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH)
