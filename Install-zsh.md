@@ -46,7 +46,11 @@ You can verify again that zsh is set as your default shell.
 echo $SHELL
 ```
 this should be the output: 
+
+```shell
+echo $SHELL
 /usr/bin/zsh
+```
 
 
 A detailed install description of zsh is on this link [official install oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH)
