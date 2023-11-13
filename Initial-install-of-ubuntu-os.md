@@ -36,18 +36,8 @@
 
 ### Install netbeans
 
-For install netbeans you have to download the os indipendent zip file. Than you can install it to the appropriate directory ~/ides/netbeans/ and any servers(like glassfish or tomcat) to the the appropriate directory ~/dev/servers
+[Install netbeans](https://github.com/lightblueseas/linuxstuff/wiki/Install-netbeans)
 
-```shell
-sudo apt-get install netbeans
-```
-
-## Install nice editors
-
-There are some editors that i install on my ubuntu installation. One of them is geany. You do that with the following command:
-```shell
-sudo apt-get install geany
-```
 ## related links
 
 * [Lubuntu install official](https://help.ubuntu.com/community/Lubuntu/Boot_Install_Login)
