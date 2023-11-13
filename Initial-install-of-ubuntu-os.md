@@ -14,22 +14,7 @@
 
 ### Install of Oh-My-Zsh
 
-You can now install Oh-My-Zsh with the command-line either `curl` or `wget`.
-
-#### via curl
-
-```shell
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
-```
-
-#### via wget
-
-```shell
-sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
-```
-
-A detailed install description of Oh-My-Zsh is on this link [github.com/robbyrussell/oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
-
+[Install-Oh‐My‐Zsh](https://github.com/lightblueseas/linuxstuff/wiki/Install-Oh%E2%80%90My%E2%80%90Zsh)
 
 ### Install java jdk
 
@@ -47,9 +32,7 @@ A detailed install description of Oh-My-Zsh is on this link [github.com/robbyrus
 
 ### Install jedit
 
-To install jedit download the java installer from jedit.org. Here is the link for the [latest jedit version](https://sourceforge.net/projects/jedit/files/latest/download)
-
-For install plugins DO NOT USE the integrated plugin manager. I downloaded once from the plugin manager and many plugins does not load. So download every plugin that you really need manually.
+[Install jedit](https://github.com/lightblueseas/linuxstuff/wiki/Install-jedit)
 
 ### Install netbeans
 
