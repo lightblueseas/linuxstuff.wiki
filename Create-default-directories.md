@@ -4,15 +4,17 @@ Create directories for the development:
 * application with no installation process apps(~/dev/app)
 * documents (~/dev/doc)
 * git (~/dev/git) 
-* keystores (~/dev/keystore) 
+* main security directory for development (~/dev/sec)
+* keystores (~/dev/sec/keystore) 
 * servers (~/dev/server) 
+* main directory for test data and files (~/dev/test)
 * temporary files (~/dev/tmp)
 * more temporary files (~/dev/temp)
 * workspaces (~/dev/wss) 
 
  You do that with the following command:
 ```shell
-mkdir ~/dev && mkdir ~/dev/app && mkdir ~/dev/doc && mkdir ~/dev/git && mkdir ~/dev/keystore && mkdir ~/dev/server && mkdir ~/dev/tmp && mkdir ~/dev/wss
+mkdir ~/dev && mkdir ~/dev/app && mkdir ~/dev/doc && mkdir ~/dev/git && mkdir ~/dev/sec && mkdir ~/dev/sec/keystore && mkdir ~/dev/server && mkdir ~/dev/temp && mkdir ~/dev/test && mkdir ~/dev/test/data && mkdir ~/dev/tmp && mkdir ~/dev/wss
 ```
 
 Now you can create directories for useful IDE's. You do that with the following command:
