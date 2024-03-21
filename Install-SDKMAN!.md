@@ -2,11 +2,7 @@
 
 Precondition is that you have curl and zip installed on your system.
 
-For install curl on your system run following command:
-
-```shell
-sudo apt-get install curl
-```
+You have to install curl so follow the instruction from [here](https://github.com/lightblueseas/linuxstuff/wiki/Install-curl)
 
 For install curl on your system run following command:
 
