@@ -33,7 +33,7 @@ sdk version
 If all went well, the current version should be displayed. Something like:
 ```shell
 script: 5.18.2
-native: 0.4.3
+native: 0.4.6
 ```
 
 For detailed information on how to install [SDKMAN!](https://sdkman.io/install) see the official site. 
