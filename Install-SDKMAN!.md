@@ -19,7 +19,6 @@ curl -s "https://get.sdkman.io" | bash
 ```
 when the installation process has finished you can check the installation with the following command:
 ```shell
-source "~/.sdkman/bin/sdkman-init.sh"
 sdk version
 ```
 if nothing shows execute the following command:
