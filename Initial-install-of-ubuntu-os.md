@@ -4,7 +4,7 @@
 
 [creation of default directories](https://github.com/lightblueseas/linuxstuff/wiki/Create-default-directories)
 
-### Install copyq. 
+### Install copyq
 
 [install copyq](https://github.com/lightblueseas/linuxstuff/wiki/Install-copyq)
 
