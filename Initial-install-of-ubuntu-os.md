@@ -1,5 +1,9 @@
 # initial install of ubuntu os with usefull tools for development
 
+### Create default directories 
+
+[creation of default directories](https://github.com/lightblueseas/linuxstuff/wiki/Create-default-directories)
+
 ### Install copyq. 
 
 [install copyq](https://github.com/lightblueseas/linuxstuff/wiki/Install-copyq)
@@ -23,10 +27,6 @@
 ### Install maven
 
 [install maven](https://github.com/lightblueseas/linuxstuff/wiki/Install-maven)
-
-### Create default directories 
-
-[creation of default directories](https://github.com/lightblueseas/linuxstuff/wiki/Create-default-directories)
 
 ## Install IDE's
 
