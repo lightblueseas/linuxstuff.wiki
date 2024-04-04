@@ -19,5 +19,5 @@ mkdir ~/dev && mkdir ~/dev/app && mkdir ~/dev/doc && mkdir ~/dev/git && mkdir ~/
 
 Now you can create directories for useful IDE's. You do that with the following command:
 ```shell
-mkdir ~/dev/ide && mkdir ~/dev/ide/eclipse && mkdir ~/dev/ide/netbeans && mkdir ~/dev/ide/jedit && mkdir ~/dev/ide/androidstudio
+mkdir ~/dev/ide && mkdir ~/dev/ide/eclipse && mkdir ~/dev/ide/netbeans && mkdir ~/dev/ide/jedit && mkdir ~/dev/ide/androidstudio && mkdir ~/dev/ide/idea
 ```
