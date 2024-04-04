@@ -12,10 +12,12 @@ sudo apt-get install git
 sudo pacman -S git
 ```
 
-Create the git directory and change to it. 
+Change to the git directory
 ```shell
-mkdir ~/dev && mkdir ~/dev/git && cd ~/dev/git
+cd ~/dev/git
 ```
+Note: Precondition is that you have already created the default directories
+
 Make sure that your file ~/.gitconfig have the appropriate configuration. To see what is the current configuration is execute the following command:
 
 ```shell
