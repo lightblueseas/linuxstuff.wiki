@@ -2,6 +2,7 @@ Create directories for the development:
 
 * main development directory (~/dev) 
 * application with no installation process apps(~/dev/app)
+* main directory for data files (~/dev/data)
 * documents (~/dev/doc)
 * git (~/dev/git) 
 * github (~/dev/git/hub) 
@@ -16,7 +17,7 @@ Create directories for the development:
 
  You do that with the following command:
 ```shell
-mkdir ~/dev && mkdir ~/dev/app && mkdir ~/dev/doc && mkdir ~/dev/git && mkdir ~/dev/git/hub && mkdir ~/dev/git/lab && mkdir ~/dev/sec && mkdir ~/dev/sec/keystore && mkdir ~/dev/server && mkdir ~/dev/temp && mkdir ~/dev/test && mkdir ~/dev/test/data && mkdir ~/dev/tmp && mkdir ~/dev/wss
+mkdir ~/dev && mkdir ~/dev/app && mkdir ~/dev/data && mkdir ~/dev/doc && mkdir ~/dev/git && mkdir ~/dev/git/hub && mkdir ~/dev/git/lab && mkdir ~/dev/sec && mkdir ~/dev/sec/keystore && mkdir ~/dev/server && mkdir ~/dev/temp && mkdir ~/dev/test && mkdir ~/dev/test/data && mkdir ~/dev/tmp && mkdir ~/dev/wss
 ```
 
 Now you can create directories for useful IDE's. You do that with the following command:
