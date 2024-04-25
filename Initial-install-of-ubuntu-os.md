@@ -1,5 +1,8 @@
 # initial install of ubuntu os with usefull tools for development
 
+### Install AntiVirus ClamAV
+[install ClamAV antivirus](https://github.com/lightblueseas/linuxstuff/wiki/How-to-Install-ClamAV)
+
 ### Create default directories 
 
 [creation of default directories](https://github.com/lightblueseas/linuxstuff/wiki/Create-default-directories)
