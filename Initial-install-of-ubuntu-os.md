@@ -3,6 +3,9 @@
 ### Install AntiVirus ClamAV
 [install ClamAV antivirus](https://github.com/lightblueseas/linuxstuff/wiki/How-to-Install-ClamAV)
 
+### Install Firewall UFW
+[install firewall](https://github.com/lightblueseas/linuxstuff/wiki/How-to-Install-the-Firewall-UFW)
+
 ### Create default directories 
 
 [creation of default directories](https://github.com/lightblueseas/linuxstuff/wiki/Create-default-directories)
