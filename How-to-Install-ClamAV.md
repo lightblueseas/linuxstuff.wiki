@@ -1,6 +1,6 @@
 # Install ClamAV
 
-This guide provides step-by-step instructions on how to install ClamAV, an open-source antivirus software, on a Linux system. We'll cover the installation on Ubuntu/Debian and CentOS/RHEL systems.
+This guide provides step-by-step instructions on how to install ClamAV, an open-source antivirus software, on a Linux system and macOS. We'll cover the installation on Ubuntu/Debian, CentOS/RHEL systems and macOS.
 
 # Prerequisites
 * A system running Linux (Ubuntu/Debian or CentOS/RHEL)
@@ -76,9 +76,61 @@ You can start a scan using:
 ```shell
 sudo clamscan --infected --recursive --exclude-dir="^/sys" /
 ```
+
+## Installing ClamAV on macOS
+
+To install ClamAV on macOS, follow these steps:
+**1. Install the Homebrew Package Manager:**
+Homebrew is a package manager for macOS. Install it by running the following command in Terminal:
+```shell
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+**2. Install ClamAV Using the brew Command:**
+Use Homebrew to install ClamAV:
+```shell
+brew install clamav
+```
+**3. Configure ClamAV:**
+Change directories and copy the ClamAV configuration files:
+```shell
+cd /usr/local/etc/clamav/
+cp freshclam.conf.sample freshclam.conf
+cp clamd.conf.sample clamd.conf
+```
+Edit the freshclam.conf file to comment out the Example line:
+```shell
+##
+## Example config file for freshclam
+## Please read the freshclam.conf(5) manual before editing this file.
+##
+# Comment or remove the line below.
+# Example
+# ...
+
+```
+Do the same for the clamd.conf file. Save both files after making the necessary adjustments.
+
+**4. Update the ClamAV Database:**
+Update the virus database:
+```shell
+freshclam
+```
+To scan the current working directory:
+```shell
+clamscan
+```
+To scan a particular file:
+```shell
+clamscan /path/to/file
+```
+To scan all files in a directory recursively:
+```shell
+clamscan -r /path/to/directory
+```
+
 ## Conclusion
 
-After following these steps, ClamAV should be successfully installed and configured on your Linux system. Regularly updating the virus database and performing system scans is crucial to maintaining system security.
+After following these steps, ClamAV should be successfully installed and configured on your Linux system. Regularly updating the virus database and performing system scans is crucial to maintaining system security. ClamAV is a powerful, open-source antivirus solution suitable for various operating systems, including macOS, Ubuntu, and CentOS/RHEL. It is highly effective for email gateway protection and integrates well with different MTAs. Following the installation and configuration steps outlined above will help you set up ClamAV and keep your system protected from malware. Regularly updating the virus database and performing system scans is crucial to maintaining system security. For more detailed options and configurations, refer to the ClamAV documentation and manual pages.
 
 ## Additional Resources
 
