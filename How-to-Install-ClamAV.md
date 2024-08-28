@@ -38,12 +38,53 @@ sudo systemctl status clamav-daemon
 This command will display the current status of the ClamAV daemon, indicating whether it is active and running.
 
 ### 4. Update Virus Database
-The effectiveness of ClamAV depends on keeping its virus database up-to-date:
+
+Before updating the ClamAV virus database, it's recommended to stop the ClamAV daemon to avoid conflicts during the update process.
+
+## 4.1 Stop the ClamAV Daemon
+
+Run the following command to stop the ClamAV daemon:
+
+```shell
+sudo systemctl stop clamav-daemon
+```
+
+
+## 4.2 Update the Virus Database
+
+After stopping the daemon, update the virus database:
 
 ```shell
 sudo freshclam
 ```
-This command updates ClamAV’s database. It's also configured to run automatically by default.
+This command updates ClamAV’s database.
+
+## 4.3 Start the ClamAV Daemon Again
+
+Once the database update is complete, restart the ClamAV daemon:
+
+```shell
+sudo systemctl start clamav-daemon
+```
+## 4.4 Script to Automate the Process
+
+You can automate this process with a simple script:
+
+```shell
+#!/bin/bash
+
+# Stop ClamAV daemon
+sudo systemctl stop clamav-daemon
+
+# Update ClamAV virus database
+sudo freshclam
+
+# Start ClamAV daemon
+sudo systemctl start clamav-daemon
+
+echo "ClamAV daemon restarted and virus database updated successfully."
+```
+
 
 ### 5. Scan for Malware
 To perform a manual scan, use:
