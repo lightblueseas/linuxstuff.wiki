@@ -29,6 +29,14 @@ After installation, you need to start the ClamAV service and enable it to run at
 sudo systemctl start clamav-daemon
 sudo systemctl enable clamav-daemon
 ```
+### 3.1 Check if ClamAV Daemon is Running
+
+To ensure the ClamAV daemon is running correctly, you can check its status using:
+```shell
+sudo systemctl status clamav-daemon
+```
+This command will display the current status of the ClamAV daemon, indicating whether it is active and running.
+
 ### 4. Update Virus Database
 The effectiveness of ClamAV depends on keeping its virus database up-to-date:
 
