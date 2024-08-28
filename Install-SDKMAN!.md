@@ -21,7 +21,7 @@ when the installation process has finished you can check the installation with t
 ```shell
 sdk version
 ```
-if nothing shows execute the following command:
+if nothing shows open a new shell console and if still nothing shows execute the following command:
 ```shell
 source "~/.sdkman/bin/sdkman-init.sh"
 ```
