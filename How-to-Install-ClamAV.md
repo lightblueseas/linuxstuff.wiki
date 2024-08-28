@@ -39,6 +39,8 @@ This command will display the current status of the ClamAV daemon, indicating wh
 
 ### 4. Update Virus Database
 
+Note:  ClamAV’s Freshclam daemon automatically updates its malware signature database at scheduled intervals. But you can do it manually as described in the following section.
+
 Before updating the ClamAV virus database, it's recommended to stop the ClamAV daemon to avoid conflicts during the update process.
 
 ## 4.1 Stop the ClamAV Daemon
@@ -48,7 +50,6 @@ Run the following command to stop the ClamAV daemon:
 ```shell
 sudo systemctl stop clamav-daemon
 ```
-
 
 ## 4.2 Update the Virus Database
 
@@ -84,7 +85,7 @@ sudo systemctl start clamav-daemon
 
 echo "ClamAV daemon restarted and virus database updated successfully."
 ```
-
+Save this script as update_clamav.sh, make it executable with chmod +x update_clamav.sh, and run it whenever you need to update the virus database.
 
 ### 5. Scan for Malware
 To perform a manual scan, use:
@@ -126,10 +127,55 @@ sudo systemctl status clamd@scan
 This command will show the status of the ClamAV daemon, helping you confirm that it is active and running as expected.
 
 ### 4. Update Virus Database
-Update the virus definitions:
+
+Note:  ClamAV’s Freshclam daemon automatically updates its malware signature database at scheduled intervals. But you can do it manually as described in the following section.
+
+Before updating the ClamAV virus database, it's recommended to stop the ClamAV daemon to avoid conflicts during the update process.
+
+## 4.1 Stop the ClamAV Daemon
+
+Run the following command to stop the ClamAV daemon:
+
+```shell
+sudo systemctl stop clamd@scan
+```
+
+## 4.2 Update the Virus Database
+
+After stopping the daemon, update the virus database:
+
 ```shell
 sudo freshclam
 ```
+This command updates ClamAV’s database.
+
+## 4.3 Start the ClamAV Daemon Again
+
+Once the database update is complete, restart the ClamAV daemon:
+
+```shell
+sudo systemctl start clamd@scan
+```
+## 4.4 Script to Automate the Process
+
+You can automate this process with a simple script:
+
+```shell
+#!/bin/bash
+
+# Stop ClamAV daemon
+sudo systemctl stop clamd@scan
+
+# Update ClamAV virus database
+sudo freshclam
+
+# Start ClamAV daemon
+sudo systemctl start clamd@scan
+
+echo "ClamAV daemon restarted and virus database updated successfully."
+```
+Save this script as update_clamav.sh, make it executable with chmod +x update_clamav.sh, and run it whenever you need to update the virus database.
+
 ### 5. Scan for Malware
 You can start a scan using:
 ```shell
