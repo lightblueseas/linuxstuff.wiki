@@ -74,6 +74,16 @@ Similar to Ubuntu/Debian, start and enable the service:
 sudo systemctl start clamd@scan
 sudo systemctl enable clamd@scan
 ```
+
+###3.1 Check if ClamAV Daemon is Running
+
+To verify that the ClamAV daemon is running, use the following command:
+
+```shell
+sudo systemctl status clamd@scan
+```
+This command will show the status of the ClamAV daemon, helping you confirm that it is active and running as expected.
+
 ### 4. Update Virus Database
 Update the virus definitions:
 ```shell
