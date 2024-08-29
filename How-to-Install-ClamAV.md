@@ -240,3 +240,4 @@ After following these steps, ClamAV should be successfully installed and configu
 ## Additional Resources
 
 ClamAV official documentation: [ClamAV Official Documentation](https://docs.clamav.net/)
+[nextcloud server configuration](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/antivirus_configuration.html)
