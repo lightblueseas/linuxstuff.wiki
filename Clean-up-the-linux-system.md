@@ -24,6 +24,12 @@ Now you can get rid of the orphaned packages with following command:
 sudo deborphan | xargs sudo apt-get -y remove --purge
 ```
 
+## GUI-Tool Stacer
+
+Stacer is a tool with a graphical user interface, and it is pretty cool so you can try it out:
+
+* [Stacer](https://oguzhaninan.github.io/Stacer-Web/)
+
 A detailed blog for this topic you can find on following links:
 
  * [askubuntu.com](https://askubuntu.com/questions/657091/whats-the-good-way-to-clean-up-the-system-and-is-bleachbit-safe-on-ubuntu-14)
