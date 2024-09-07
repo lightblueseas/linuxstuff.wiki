@@ -37,3 +37,17 @@ native: 0.4.6
 ```
 
 For detailed information on how to install [SDKMAN!](https://sdkman.io/install) see the official site. 
+
+# Install Specific Java Version
+
+For show a list of all provided java versions execute the following command:
+```shell
+sdk list java
+```
+
+This will list all java versions. Copy from the column 'Identifier' the value, we will use for our example the value '21.0.4-tem'. The shell command would look something like the following command:
+
+```shell
+sdk install java 21.0.4-tem
+```
+A question will follow if you want to set as the default jdk version, select 'n' if you do not want to.
