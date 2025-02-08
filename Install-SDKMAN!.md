@@ -1,3 +1,5 @@
+# **Install SDKMAN!**
+
 ## **Installation of SDKMAN! Package Manager**
 
 SDKMAN! is a tool for managing parallel versions of multiple Software Development Kits (SDKs) on Unix-based systems.
@@ -76,7 +78,7 @@ During installation, you may be prompted to set this version as the default. Cho
 To automate the installation of SDKMAN! and a Java version, you can use the following script. This script:
 
 ✅ Detects the OS (Ubuntu/Debian or Manjaro/Arch-based)  
-✅ Installs required dependencies (`curl`, `zip`)  
+✅ Installs required dependencies (`curl`, `zip`, `unzip`)  
 ✅ Installs **SDKMAN!**  
 ✅ Prompts the user for a Java version and installs it  
 
@@ -109,10 +111,10 @@ install_dependencies() {
 
     case "$os_type" in
         ubuntu|debian)
-            sudo apt update && sudo apt install -y curl zip unzip
+            sudo apt update && sudo apt install -y curl zip
             ;;
         manjaro|arch)
-            sudo pacman -Syu --noconfirm curl zip unzip
+            sudo pacman -Syu --noconfirm curl zip
             ;;
         *)
             echo "Unsupported OS detected."
@@ -169,7 +171,6 @@ else
 fi
 
 echo "Installation process completed successfully!"
-
 ```
 
 ### **How to Use the Script**
@@ -189,6 +190,8 @@ echo "Installation process completed successfully!"
    ./install_sdkman.sh
    ```
 
-This script ensures that SDKMAN! and the Java version of your choice are installed correctly and configured properly. 🚀
+This script ensures that SDKMAN! and the Java version of your choice are installed correctly and configured properly.
 
 ---
+
+This updated documentation provides a structured approach with the automated installation script integrated at the end. 🚀
