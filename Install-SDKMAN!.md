@@ -190,8 +190,7 @@ echo "Installation process completed successfully!"
    ./install_sdkman.sh
    ```
 
-This script ensures that SDKMAN! and the Java version of your choice are installed correctly and configured properly.
+This script ensures that SDKMAN! and the Java version of your choice are installed correctly and configured properly. 🚀
 
 ---
 
-This updated documentation provides a structured approach with the automated installation script integrated at the end. 🚀
