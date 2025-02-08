@@ -10,13 +10,13 @@ Ensure that you have **curl** and **zip** installed on your system before procee
 ### **Ubuntu/Debian-based Systems**
 To install `curl` and `zip`, run:
 ```shell
-sudo apt install curl zip -y
+sudo apt install curl zip unzip -y
 ```
 
 ### **Manjaro (Arch-based Systems)**
 For Manjaro, install the required dependencies using:
 ```shell
-sudo pacman -Syu curl zip --noconfirm
+sudo pacman -Syu curl zip unzip --noconfirm
 ```
 
 ---
@@ -109,10 +109,10 @@ install_dependencies() {
 
     case "$os_type" in
         ubuntu|debian)
-            sudo apt update && sudo apt install -y curl zip
+            sudo apt update && sudo apt install -y curl zip unzip
             ;;
         manjaro|arch)
-            sudo pacman -Syu --noconfirm curl zip
+            sudo pacman -Syu --noconfirm curl zip unzip
             ;;
         *)
             echo "Unsupported OS detected."
@@ -169,6 +169,7 @@ else
 fi
 
 echo "Installation process completed successfully!"
+
 ```
 
 ### **How to Use the Script**
